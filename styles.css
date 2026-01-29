@@ -1,0 +1,141 @@
+.site-header h1 {
+    font-family: "Montserrat", sans-serif;
+    color: rgb(255, 255, 255);
+    font-size: 5rem;
+}
+
+.site-header {
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    height: 100vh;
+}
+
+body {
+    background-color: black;
+}
+
+.top-bar {
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    height: 45px;
+    display: flex;gap: 30px;
+    justify-content: flex-start; 
+    align-items: center;
+    font-weight: bold;
+    font-family: "Montserrat", sans-serif;
+    font-size: 23px;
+
+    width: 100%;          
+    margin: 0 auto;      
+    padding-left: 15px;  
+}
+
+
+.hoverVideo {
+  position: absolute;
+  top: 1000px;
+  left: 150px;
+}
+
+.hoverVideo2 {
+    position: absolute;
+    top: 1200px;
+    left: 400px;
+}
+
+
+
+.Skriftsigmund {
+    white-space: pre-line;
+    font-family: "Montserrat", sans-serif;
+    color: rgb(255, 255, 255);
+    position: absolute;
+    top: 1010px;
+    left: 500px;
+}
+
+
+.OMMEGTEKST {
+    color: #ffffff;
+    font-family: "Montserrat", sans-serif;
+    font-size: 4rem;
+    font-weight: bold;
+    position: absolute;
+    top: 875px;
+    left: 500px;
+
+    
+} 
+
+.Edgardo {
+    font-size: 0.8rem;
+    text-align: center;
+    white-space: pre-line;
+    font-family: "Montserrat", sans-serif;
+    color: rgb(255, 255, 255);
+    position: absolute;
+    top: 1210px;
+    left: 600px;
+}
+
+.instab img {
+  width: 30px;
+  height: 30px;
+  position: absolute;
+  top: 15px;
+  right: 30px;
+
+}
+
+.tiktokicon img {
+  width: 28px;
+  height: 27px;
+  position: absolute;
+  top: 17px;
+  right: 76px;
+
+}
+
+.top-bar .nav-link {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+.scroll-image {
+  width: 200px;
+  height: 200px;
+  position:absolute;
+  top: 140px;
+  left: 523px;
+  
+}
+
+.scroll-image {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.scroll-image.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.home-knapp {
+    color: black;
+    text-decoration: none;
+}
+
+.contact-knapp {
+    color: black;
+    text-decoration: none;
+}
+
+
